@@ -1,0 +1,6 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+*.egg-info/
+Reacher*/
+*.x86_64
